@@ -1,6 +1,0 @@
-
-target/
-*.class
-.vscode/
-.idea/
-.env
