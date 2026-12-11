@@ -1,0 +1,9 @@
+com\grocery\dao\UserDAO.class
+com\grocery\model\Product.class
+com\grocery\ui\RegisterFrame.class
+com\grocery\TestConnection.class
+com\grocery\database\PasswordUtil.class
+com\grocery\model\User.class
+com\grocery\ui\LoginFrame.class
+com\grocery\Main.class
+com\grocery\database\DBConnection.class
